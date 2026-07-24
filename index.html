@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Rainbow Cinema</title>
+  <title>彩虹电影院 | Rainbow Cinema</title>
   <style>
     :root{
       --bg:#120b2f;
@@ -125,18 +125,18 @@
         <div class="cover-card">
           <div class="cover-overlay">
             <div class="glass">
-              <div class="kicker">Rainbow Cinema </div>
-              <h1 class="title">Step into the movie world,<br>find the stories that move you first</h1>
+              <div class="kicker">Rainbow Cinema · 彩虹电影院</div>
+              <h1 class="title">穿进电影世界，<br>找到最先打动你的故事</h1>
               <p class="subtitle">Step into the movie world and find the stories that move you.</p>
-              <p class="intro">You receive a mysterious movie ticket.
-The usher tells you:
-Tonight, you may step into a film and become either the protagonist or the person who changes the protagonist’s fate.。
-What kind of story will you enter?
-What emotions, relationships, and worlds will draw you in first?
-Answer these questions and we'll match you with the Pride movie journey that best fits you.</p>
+              <p class="intro">你收到一张来历不明的电影票。
+检票员告诉你：
+今晚你可以穿进一部电影，成为主角，或者改写主角命运的人。
+你会进入怎样的故事？
+你会先被哪一种情绪、关系和世界吸引？
+做完这组选择题，我们会为你匹配一条最适合入门 Pride 电影世界的路线。</p>
               <div class="actions">
-                <button class="btn" id="startBtn">Start Quiz</button>
-                <button class="btn secondary" id="howBtn">How It Works</button>
+                <button class="btn" id="startBtn">开始测试 Start</button>
+                <button class="btn secondary" id="howBtn">玩法说明</button>
               </div>
             </div>
           </div>
@@ -155,11 +155,11 @@ Answer these questions and we'll match you with the Pride movie journey that bes
           <h2 id="qTitle" class="question-title"></h2>
           <div id="options"></div>
           <div class="nav">
-            <button class="btn secondary" id="prevBtn">Previous</button>
-            <button class="btn" id="nextBtn">Next</button>
+            <button class="btn secondary" id="prevBtn">上一题</button>
+            <button class="btn" id="nextBtn">下一题</button>
           </div>
         </div>
-        <div class="footer-note">12 Questions · Single Choice · Discover Your Pride Movie Route</div>
+        <div class="footer-note">单选题 · 12 题 · 结果将匹配为 4 条 Pride 观影推荐路线之一</div>
       </div>
     </section>
 
@@ -175,8 +175,8 @@ Answer these questions and we'll match you with the Pride movie journey that bes
             <div id="tieNote" class="note hidden"></div>
             <div class="note">请前往公司前台抽取你的专属 Pride 电影小卡。<br>Please go to the reception desk to draw your Pride movie card.</div>
             <div class="actions">
-              <button class="btn" id="restartBtn">Retry</button>
-              <button class="btn secondary" id="backCoverBtn">Home</button>
+              <button class="btn" id="restartBtn">再测一次 Retry</button>
+              <button class="btn secondary" id="backCoverBtn">返回封面 Home</button>
             </div>
           </div>
         </div>
@@ -188,12 +188,12 @@ Answer these questions and we'll match you with the Pride movie journey that bes
   <script>
     const questions = [
       {
-        title: 'Q1. As you step into a movie world, you can choose your starting role. Which would you pick?',
+        title: 'Q1. 你穿越进电影世界，首先可以选择自己的“初始设定”。你会选——',
         options: [
-          'First things first: a relationship that makes your heart race and stays with you long after it ends.',
-          'I want to enter with a mission to change the world, even without superpowers.',
-          'I would rather stay curious and explore who I am as the story unfolds.',
-          'I hope to be a warm, reliable presence in someone else’s life.'
+          '别的都先放一放，先拥有一段会让人心跳加速、后劲很长的关系。',
+          '带着“想为世界做点什么”的使命进场，就算没有超能力，也想成为推动改变的人。',
+          '不急着定义自己，先保留一点迷茫和好奇，边走边长大。',
+          '自己是否闪耀没那么重要，更希望成为别人生命里那个温柔、可靠、接得住人的存在。'
         ]
       },
       {
